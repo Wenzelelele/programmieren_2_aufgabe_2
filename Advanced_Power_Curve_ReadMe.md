@@ -1,5 +1,5 @@
 
-Programmieren 2 – Aufgabe 2-4
+ # Programmieren 2 – Aufgabe 3
 Dieses Repository enthält die Abgabe zur Aufgabe „Interaktiver Plot" aus der Programmierübung II.
 Ziel des Projekts ist es, Aktivitätsdaten mit pandas einzulesen und aufzubereiten. Anschließend wird eine Powerkurve berechnet und mit plotly visualisiert.
 
@@ -15,10 +15,10 @@ Ob uv installiert ist, kann mit folgendem Befehl geprüft werden:
 bashuv --version
 Falls uv noch nicht installiert ist, kann es über den offiziellen Installer installiert werden.
 
-# Windows (PowerShell)
+Dann in der Powershell
 Projekt klonen
 Das Repository kann mit Git heruntergeladen werden:
-bashgit clone https://github.com/<Wenzelelele>/<programmieren_2_aufgabe_2>.git
+bashgit clone https://github.com/Wenzelelele/programmieren_2_aufgabe_2.git
 Danach in den Projektordner wechseln.
 
 Projekt mit uv installieren
