@@ -5,9 +5,9 @@ Ziel des Projekts ist es, Aktivitätsdaten mit pandas einzulesen und aufzubereit
 
 Um das Projekt auszuführen, werden folgende Programme benötigt:
 
-Python 3.11 oder neuer
-Git
-uv
+-Python 3.11 oder neuer
+-Git
+-uv
 
 Ob Python installiert ist, kann mit folgendem Befehl geprüft werden:
 bashpython -V
@@ -16,23 +16,23 @@ bashuv --version
 Falls uv noch nicht installiert ist, kann es über den offiziellen Installer installiert werden.
 
 Dann in der Powershell
-Projekt klonen
-Das Repository kann mit Git heruntergeladen werden:
+-Projekt klonen
+-Das Repository kann mit Git heruntergeladen werden:
 bashgit clone https://github.com/Wenzelelele/programmieren_2_aufgabe_2.git
-Danach in den Projektordner wechseln.
+-Danach in den Projektordner wechseln.
 
-Projekt mit uv installieren
-Das Projekt wird mit uv verwaltet.
-Alle benötigten Pakete stehen in der Projektkonfiguration pyproject.toml und werden mit folgendem Befehl installiert:
+-Projekt mit uv installieren
+
+-Alle benötigten Pakete stehen in der Projektkonfiguration pyproject.toml und werden mit folgendem Befehl installiert:
 bashuv init
-Dabei wird automatisch eine virtuelle Umgebung erstellt und alle Abhängigkeiten werden installiert.
-Wichtig ist, dass die Datei uv.lock im Repository vorhanden ist. Dadurch können andere Personen das Projekt mit denselben Paketversionen installieren.
-Benötigte Python-Pakete
-Für das Projekt werden folgende Pakete verwendet:
+-Dabei wird automatisch eine virtuelle Umgebung erstellt und alle Abhängigkeiten werden installiert.
+-Wichtig ist, dass die Datei uv.lock im Repository vorhanden ist. Dadurch können andere Personen das Projekt mit denselben Paketversionen installieren.
+Benötigte Python-Pakete:
 
-pandas zum Einlesen und Verarbeiten der Daten
-numpy für numerische Berechnungen
-plotly zum Erstellen interaktiver Grafiken
+
+-pandas zum Einlesen und Verarbeiten der Daten
+-numpy für numerische Berechnungen
+-splotly zum Erstellen interaktiver Grafiken
 
 
 Die Datei enthält alle Funktionen zur Datenverarbeitung und Visualisierung.
