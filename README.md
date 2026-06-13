@@ -5,12 +5,6 @@ Eine Streamlit-App zur Visualisierung und Auswertung von EKG-Daten. Die App erm√
 ![alt text](data/pictures/EKG_App.png)
 ![alt text](data/pictures/EKG.png)
 
-Funktionen
-
-Auswahl der Versuchsperson mit Bild und Personendaten
-EKG-Plot mit automatisch erkannten Peaks
-Anzeige der maximalen und durchschnittlichen Herzfrequenz in BPM
-
 
 Installation und Start
 
