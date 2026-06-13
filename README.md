@@ -1,3 +1,35 @@
-# programmieren_2_aufgabe_2
-Um den Code ausführen zu können, installieren sie UV im Browser. Dann müssen sie einen neuen Ordner für das Projekt erstellen und das Repository auf Github klonen (passenden Link kopieren). Im neuen Ordner öffnen sie ein Terminal und kopieren sie den Link vom geklonten Repository hinein. Dann initialisieren sie das Projekt indem Sie den Befehl „uv init“ im Terminal eingeben. Als nächstes muss man Streamlit, Numpy, Pandas und Plotly importieren, über den Befehl uv add. Nun kann man den Code in VS Code ausführen und nach den entsprechenden Bedürfnissen anpassen :). 
-Auf der ersten Seite sieht man einen Plot der EKG Daten. Auf der zweiten Seite sieht man eine Leistungskurve von einer 30 min Trainingseinheit und die zugehörige Herzfrequenz. Man kann seine maximale Herzfrequenz eingeben und darauf basierende werden dann 5 Zonen berechnet und angezeigt. Weiter unten in der Tabelle kann man dann die Zeit in den Zonen und die durchschnittliche Leistung in den Zonen auslesen. ![alt text](plot.png)
+EKG App
+
+Eine Streamlit-App zur Visualisierung und Auswertung von EKG-Daten. Die App ermöglicht die Auswahl von Versuchspersonen, zeigt deren EKG-Signal mit markierten Peaks an und berechnet die durchschnittliche sowie maximale Herzfrequenz.
+
+![alt text](data/pictures/EKG_App.png)
+![alt text](data/pictures/EKG.png)
+
+Funktionen
+
+Auswahl der Versuchsperson mit Bild und Personendaten
+EKG-Plot mit automatisch erkannten Peaks
+Anzeige der maximalen und durchschnittlichen Herzfrequenz in BPM
+
+
+Installation und Start
+
+Voraussetzungen: uv und Git müssen installiert sein. Im Terminal vom Ordner, wo das Projekt abgelegt werden soll:
+
+1. Repository klonen 
+
+git clone https://github.com/Wenzelelele/programmieren_2_aufgabe_2.git
+
+2. In den Projektordner wechseln
+
+cd programmieren_2_aufgabe_2
+
+3. Abhängigkeiten installieren
+
+uv sync
+
+4. App starten
+
+uv run streamlit run main.py
+
+Die App öffnet sich automatisch im Browser.

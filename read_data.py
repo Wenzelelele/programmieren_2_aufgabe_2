@@ -34,5 +34,5 @@ def find_person_data_by_name(suchstring):
             return eintrag
     return {}
 
-df_activity = pd.read_csv("data/activity_data.csv")
+df_activity = pd.read_csv("data/activities/activity.csv")
 df_activity.head()
